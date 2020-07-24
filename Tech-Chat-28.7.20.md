@@ -4,7 +4,7 @@
 
 * **QA: Search a practitioner story** - Trystan/Stephanie/Olivia
 
-   -- **Question: Capability Statement test - should we have a test that makes a request to the /metadata/ endpoint? If so, where?** - Trystan
+   -- **Question: Capability Statement test - should we have a test that makes a request to the /metadata/ endpoint? If so, where? (I created this test in the PractitionerProviderWebTest for now, but wonder if it belongs elsewhere.)** - Trystan
 
      > 
 
