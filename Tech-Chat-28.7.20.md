@@ -8,7 +8,7 @@
 
      > 
 
-   -- **Question: @ParameterizedTest JUnit5 annotation - we can use it to give parameters to tests if we want to reduce the test file length, but at what cost for readability? ** - Trystan
+   -- **Question: @ParameterizedTest JUnit5 annotation - we can use it to give parameters to tests if we want to reduce the test file length, but at what cost for readability?** - Trystan
 
      > 
 
