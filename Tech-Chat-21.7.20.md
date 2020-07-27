@@ -49,7 +49,7 @@
 
 * **Create request-driven interceptors going forward** - Team
 
-* **Assert on Operation Outcomes in the more comprehensive way and reuse this method** - Team
+* **Assert on Operation Outcomes in the more comprehensive way and reuse this method** - Team - **DONE**
 
 * **Research if it’s possible to catch requests in the Provider instead of creating Interceptors** - Trystan
 
