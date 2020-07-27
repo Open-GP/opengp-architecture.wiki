@@ -8,6 +8,10 @@
 
      > 
 
+   -- **Question: @ParameterizedTest JUnit5 annotation - we can use it to give parameters to tests if we want to reduce the test file length, but at what cost for readability? ** - Trystan
+
+     > 
+
    -- **Showcase and feedback: Operation outcome refactoring - creation of GPConnectCoding enum and creation of test helpers. Question: Is it possible to have a test class that is shared between modules?** - Trystan
 
      >
