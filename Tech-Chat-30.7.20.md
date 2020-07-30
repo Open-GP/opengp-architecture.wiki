@@ -6,7 +6,7 @@
 
    -- **Question: Capability Statement test - should we have a test that makes a request to the /metadata/ endpoint? If so, where? (I created this test in the PractitionerProviderWebTest for now, but wonder if it belongs elsewhere.)** - Trystan
 
-     > 
+     > Yes - as there is a feature test for the capability statement for each action and resource combination, we should have a separate web test for hitting this endpoint.
 
    -- **Question: @ParameterizedTest JUnit5 annotation - we can use it to give parameters to tests if we want to reduce the test file length, but at what cost for readability?** - Trystan
 
