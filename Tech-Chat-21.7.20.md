@@ -45,14 +45,14 @@
 
 ## Actions
 
- - [x] **Create a wiki page for this tech chat session** - Trystan - **DONE**
+- [x] **Create a wiki page for this tech chat session** - Trystan
 
-* **Create request-driven interceptors going forward** - Team - **DONE**
+- [x] **Create request-driven interceptors going forward** - Team
 
-* **Assert on Operation Outcomes in the more comprehensive way and reuse this method** - Team - **DONE**
+- [x] **Assert on Operation Outcomes in the more comprehensive way and reuse this method** - Team
 
-* **Research if it’s possible to catch requests in the Provider instead of creating Interceptors** - Trystan - **DONE**
+- [x] **Research if it’s possible to catch requests in the Provider instead of creating Interceptors** - Trystan
 
-* **Find out what the no argument endpoint should return for each resource** - Trystan - **DONE**
+- [x] **Find out what the no argument endpoint should return for each resource** - Trystan - **DONE**
 
-* **Add integration tests placeholder card** - Trystan - **DONE**
+- [x] **Add integration tests placeholder card** - Trystan - **DONE**
