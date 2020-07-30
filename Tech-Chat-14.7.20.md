@@ -18,10 +18,10 @@
 
 ## Actions
 
-- [x] We should create a wiki page for each tech chat session - Trystan
+- [x] We should create a wiki page for each tech chat session - **Trystan**
 
-- [x] Add references to [OpenMRS REST API endpoint](http://localhost:8080/openmrs/ws/rest/v1/patient) and [Glossary of NHS Connect](https://github.com/nhsconnect/gpconnect/blob/develop/_data/glossary.yml) in wiki - Trystan
+- [x] Add references to [OpenMRS REST API endpoint](http://localhost:8080/openmrs/ws/rest/v1/patient) and [Glossary of NHS Connect](https://github.com/nhsconnect/gpconnect/blob/develop/_data/glossary.yml) in wiki - **Trystan**
 
-- [x] Move operation outcome logic down to Operation Outcome creation - Stephanie/Trystan
+- [x] Move operation outcome logic down to Operation Outcome creation - **Stephanie/Trystan**
 
-- [x] Create a card for creating an architecture diagram for OpenGP - Olivia/Mircea/Joel
+- [x] Create a card for creating an architecture diagram for OpenGP - **Olivia/Mircea/Joel**
