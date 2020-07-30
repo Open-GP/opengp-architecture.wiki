@@ -51,7 +51,7 @@
 
 * **Assert on Operation Outcomes in the more comprehensive way and reuse this method** - Team - **DONE**
 
-* **Research if it’s possible to catch requests in the Provider instead of creating Interceptors** - Trystan
+* **Research if it’s possible to catch requests in the Provider instead of creating Interceptors** - Trystan - **DONE**
 
 * **Find out what the no argument endpoint should return for each resource** - Trystan - **DONE**
 
