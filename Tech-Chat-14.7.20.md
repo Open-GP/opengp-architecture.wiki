@@ -1,4 +1,4 @@
-# Topics
+## Topics
 
 * How can we make the building of the opengp-distro faster?
 
@@ -16,12 +16,12 @@
 
 * Capability Statement Test - Olivia/Joel
 
-# Actions
+## Actions
 
-* We should create a wiki page for each tech chat session - Trystan - **DONE**
+- [x] We should create a wiki page for each tech chat session - Trystan
 
-* Add references to [OpenMRS REST API endpoint](http://localhost:8080/openmrs/ws/rest/v1/patient) and [Glossary of NHS Connect](https://github.com/nhsconnect/gpconnect/blob/develop/_data/glossary.yml) in wiki - Trystan - **DONE**
+- [x] Add references to [OpenMRS REST API endpoint](http://localhost:8080/openmrs/ws/rest/v1/patient) and [Glossary of NHS Connect](https://github.com/nhsconnect/gpconnect/blob/develop/_data/glossary.yml) in wiki - Trystan
 
-* Move operation outcome logic down to Operation Outcome creation - Stephanie/Trystan - **DONE**
+- [x] Move operation outcome logic down to Operation Outcome creation - Stephanie/Trystan
 
-* Create a card for creating an architecture diagram for OpenGP - Olivia/Mircea/Joel - **DONE**
+- [x] Create a card for creating an architecture diagram for OpenGP - Olivia/Mircea/Joel
