@@ -43,4 +43,4 @@
 
 -- Document any inconsistencies that arise in the [spreadsheet](https://docs.google.com/spreadsheets/d/16brri4-WBnP8GMCAlsT4FEaHN6vxdHYHg2vBKMRJCT4/edit#gid=0) - Team
 
--- Create a card to make a copy of our test demonstrator data locally for tests - Joel - **DONE**
+- [x] Create a card to make a copy of our test demonstrator data locally for tests - Joel
