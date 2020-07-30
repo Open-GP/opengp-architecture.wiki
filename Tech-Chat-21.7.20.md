@@ -53,6 +53,6 @@
 
 - [x] **Research if it’s possible to catch requests in the Provider instead of creating Interceptors** - Trystan
 
-- [x] **Find out what the no argument endpoint should return for each resource** - Trystan - **DONE**
+- [x] **Find out what the no argument endpoint should return for each resource** - Trystan
 
-- [x] **Add integration tests placeholder card** - Trystan - **DONE**
+- [x] **Add integration tests placeholder card** - Trystan
