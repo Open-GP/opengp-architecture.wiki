@@ -21,3 +21,9 @@
      >
 
    -- **Question: How should we approach [inconsistencies](https://docs.google.com/spreadsheets/d/16brri4-WBnP8GMCAlsT4FEaHN6vxdHYHg2vBKMRJCT4/edit?usp=sharing) between docs and feature tests, as we're coming up against them increasingly frequently** - Olivia
+
+     >
+
+   -- **Question: Should we swap the roles/responsibilities of resource services and mappers classes?** - Trystan
+
+     >
