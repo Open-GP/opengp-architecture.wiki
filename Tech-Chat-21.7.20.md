@@ -45,7 +45,7 @@
 
 ## Actions
 
-- [x] **Create a wiki page for this tech chat session** - Trystan
+- [x] Create a wiki page for this tech chat session - **Trystan**
 
 - [x] **Create request-driven interceptors going forward** - Team
 
