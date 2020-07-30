@@ -34,6 +34,11 @@
 
      > 
 
+* **Tests: Provider test have a dependancy on: https://orange.testlab.nhs.uk/gpconnect-demonstrator/v1/fhir**
+
+   -- **Question: Should make a local copy of the data, so we no-longer have that dependancy?** - Joel 
+
+
 ## Actions
 
 -- Create separate web test file for metadata endpoint - Trystan
