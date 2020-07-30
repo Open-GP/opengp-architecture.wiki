@@ -47,7 +47,7 @@
 
 * **Create a wiki page for this tech chat session** - Trystan - **DONE**
 
-* **Create request-driven interceptors going forward** - Team
+* **Create request-driven interceptors going forward** - Team - **DONE**
 
 * **Assert on Operation Outcomes in the more comprehensive way and reuse this method** - Team - **DONE**
 
