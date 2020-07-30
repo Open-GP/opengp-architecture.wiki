@@ -44,3 +44,5 @@
 -- Create separate web test file for metadata endpoint - Trystan
 
 -- Move edge test cases down from the web test level to the unit test level for all resources - Team
+
+-- Document any inconsistencies that arise in the [spreadsheet](https://docs.google.com/spreadsheets/d/16brri4-WBnP8GMCAlsT4FEaHN6vxdHYHg2vBKMRJCT4/edit#gid=0) - Team
