@@ -33,3 +33,8 @@
    -- **Redesign of how we enhance our FHIR resources to be GPConnect compliant** - Mircea/Trystan/Olivia
 
      > 
+
+## Actions
+
+-- Create separate web test file for metadata endpoint - Trystan
+
