@@ -1,17 +1,17 @@
-FHIR (Fast Healthcare Interoperability Resources) is a standard for exchanging healthcare information electronically.
+* FHIR (Fast Healthcare Interoperability Resources) is a standard for exchanging healthcare information electronically.
 
-FHIR is the old implementation and FHIR2 is the more recent implementation of the FHIR standard- the one we care about.
+* FHIR is the old implementation and FHIR2 is the more recent implementation of the FHIR standard- the one we care about.
 
-r3 and r4 are versions of FHIR.
+* r3 and r4 are versions of FHIR.
 
-FHIR2 is built for the r4 version but has support for the r3 version too.
+* FHIR2 is built for the r4 version but has support for the r3 version too.
 
-GPConnect uses r3 and OpenMRS uses r4.
+* GPConnect uses r3 and OpenMRS uses r4.
 
-Therefore when we retrieve an OpenMRS resource, we need to convert it to an r4 FHIR resource, then to an r3 FHIR resource so that it is consistent with the version being used by GPConnect.
+* Therefore when we retrieve an OpenMRS resource, we need to convert it to an r4 FHIR resource, then to an r3 FHIR resource so that it is consistent with the version being used by GPConnect.
 
-The conversion of r4 FHIR resource --> r3 FHIR resource is handled by a convertor in the HAPI Library that we make use of.
-
+* The conversion of r4 FHIR resource --> r3 FHIR resource is handled by a convertor in the HAPI Library that we make use of.
+<br/>
 
 ### This example uses the flow for reading a patient
 
