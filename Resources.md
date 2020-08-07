@@ -13,6 +13,10 @@
 > * [Practioner](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Practitioner-1)
 > * [Location](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Location-1)
 > * [Patient](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Patient-1)
+> * [Appointment](https://fhir.nhs.uk/STU3/StructureDefinition/GPConnect-Appointment-1)
+> * [Slot](https://fhir.nhs.uk/STU3/StructureDefinition/GPConnect-Slot-1)
+> * [Organisation](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Organization-1)
+
 * [Interaction IDs](https://developer.nhs.uk/apis/gpconnect-1-2-7/integration_interaction_ids.html#foundations-interactions) - A list of GP Connect API interaction IDs
 
 ### API Definitions
