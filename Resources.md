@@ -7,7 +7,7 @@
 
 ## GP Connect API
 * [GP Connect Repository](https://github.com/nhsconnect/gpconnect) - The source repository for the GP Connect specification. 
-> * [Pages](https://github.com/nhsconnect/gpconnect/tree/develop/pages) - Contains numerous markdowns outlining specifications met to be gpconnect compliant. 
+> * [Pages](https://github.com/nhsconnect/gpconnect/tree/develop/pages) - Contains numerous markdowns outlining specifications that need to be met to comply with the GP Connect standard. 
 > * [Foundations](https://github.com/nhsconnect/gpconnect/blob/develop/pages/foundations/foundations.md) - Covers the basic API requirements and prerequisites needed to use the GP Connect APIs.
 * [Resource structure definitions](http://orange.testlab.nhs.uk/) - Provides a detailed structure of a resource.
 > * [Practitioner](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Practitioner-1)
