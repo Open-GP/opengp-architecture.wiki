@@ -24,3 +24,4 @@
 4. Fhir(r3) Patient Resource is enhanced in `GPConnectPatientProvider.java`: `nhsPatientMapper.enhance(patient)`
 
 
+<img src="https://raw.githubusercontent.com/Open-GP/opengp-architecture/master/Diagrams/FHIR-r4-r3-patient.png" width="650"/>
