@@ -9,6 +9,7 @@
 * [GpConnect Repository](https://github.com/nhsconnect/gpconnect) - The source repository for the GP Connect specification. 
 > * [Pages](https://github.com/nhsconnect/gpconnect/tree/develop/pages) - Contains numerous markdowns outlining specifications met to be gpconnect compliant. 
 > * [Foundations](https://github.com/nhsconnect/gpconnect/blob/develop/pages/foundations/foundations.md) - Covers the basic API requirements and prerequisites needed to use the GP Connect APIs.
+> [Interaction IDs](https://developer.nhs.uk/apis/gpconnect-1-2-7/integration_interaction_ids.html#foundations-interactions) - A list of GP Connect API interaction IDs
 
 <br/>
 
@@ -30,19 +31,26 @@
 > * [Location](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Location-1)
 > * [Patient](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Patient-1)
 
+
 <br/>
 
 ## FHIR
-
+> FHIR is a standard describing data resources and an application programming interface (API) for exchanging electronic health records 
 * [Overview](http://www.hl7.org/implement/standards/fhir/STU3/overview-dev.html) - A developer-friendly introduction to the FHIR specification.
-> * [FHIR STU3](https://www.hl7.org/fhir/stu3/) - An introduction to the version of Fhir being used in GP Connect
+* [FHIR STU3](https://www.hl7.org/fhir/stu3/) - An introduction to the version of Fhir being used in GP Connect
+
+## Spine
+ > Spine supports the IT infrastructure for health and social care in England.
+* [Overview](https://digital.nhs.uk/services/spine) - An overview of Spine.
+* [Spine Directory Service](https://developer.nhs.uk/apis/gpconnect-1-2-7/integration_spine_directory_service.html) An endpoint and identifier directory for Spine and Spine connected systems, containing information on accredited systems, services and NHS registered users
+
 
 <br/>
 
 ## General
 
 * [Glossary](https://github.com/Open-GP/openmrs-module-gpconnect/wiki/Glossary-of-Terms) 
-* [Spine]
+* [Personal Demographic Service](https://developer.nhs.uk/apis/gpconnect-1-2-7/integration_personal_demographic_service.html) - Tracing of patients to obtain their NHS number, date of birth and current registered GP organisation.
 
 
 
