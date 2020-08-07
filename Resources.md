@@ -6,12 +6,12 @@
 > * [Pages](https://github.com/nhsconnect/gpconnect/tree/develop/pages) - Contains numerous markdowns outlining specifications that need to be met to comply with the GP Connect standard. 
 > * [Foundations](https://github.com/nhsconnect/gpconnect/blob/develop/pages/foundations/foundations.md) - Covers the basic API requirements and prerequisites needed to use the GP Connect APIs.
 * [Resource structure definitions](http://orange.testlab.nhs.uk/) - Provides a detailed structure of a resource.
-> * [Practitioner](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Practitioner-1)
-> * [Location](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Location-1)
-> * [Patient](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Patient-1)
-> * [Appointment](https://fhir.nhs.uk/STU3/StructureDefinition/GPConnect-Appointment-1)
-> * [Slot](https://fhir.nhs.uk/STU3/StructureDefinition/GPConnect-Slot-1)
-> * [Organisation](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Organization-1)
+> * [Practitioner](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Practitioner-1) - Represents the healthcare professional directly or indirectly involved in the provision of healthcare related services.
+> * [Location](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Location-1) - Provides information and details on the physical location and the services provided
+> * [Patient](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Patient-1) - Represents the patient involved in the provision of healthcare related services
+> * [Appointment](https://fhir.nhs.uk/STU3/StructureDefinition/GPConnect-Appointment-1) - Provides information on the booking of a healthcare event
+> * [Slot](https://fhir.nhs.uk/STU3/StructureDefinition/GPConnect-Slot-1) - Provides time-slots on a schedule that may be available to book for an appointment.
+> * [Organisation](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Organization-1) - Represents the organisation that employs the healthcare professional.
 
 * [Interaction IDs](https://developer.nhs.uk/apis/gpconnect-1-2-7/integration_interaction_ids.html#foundations-interactions) - A list of GP Connect API interaction IDs
 
