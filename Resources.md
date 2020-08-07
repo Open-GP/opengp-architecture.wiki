@@ -9,7 +9,7 @@
 * [GpConnect Repository](https://github.com/nhsconnect/gpconnect) - The source repository for the GP Connect specification. 
 > * [Pages](https://github.com/nhsconnect/gpconnect/tree/develop/pages) - Contains numerous markdowns outlining specifications met to be gpconnect compliant. 
 > * [Foundations](https://github.com/nhsconnect/gpconnect/blob/develop/pages/foundations/foundations.md) - Covers the basic API requirements and prerequisites needed to use the GP Connect APIs.
-> [Interaction IDs](https://developer.nhs.uk/apis/gpconnect-1-2-7/integration_interaction_ids.html#foundations-interactions) - A list of GP Connect API interaction IDs
+
 
 <br/>
 
@@ -24,12 +24,22 @@
 
 <br/>
 
-## Structure definitions
+## GP Connect API
 
-* [General resources](http://orange.testlab.nhs.uk/) - Provides a detailed structure of a Resource.
+* [Resource structure definitions](http://orange.testlab.nhs.uk/) - Provides a detailed structure of a Resource.
 > * [Practioner](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Practitioner-1)
 > * [Location](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Location-1)
 > * [Patient](https://fhir.nhs.uk/STU3/StructureDefinition/CareConnect-GPC-Patient-1)
+* [Interaction IDs](https://developer.nhs.uk/apis/gpconnect-1-2-7/integration_interaction_ids.html#foundations-interactions) - A list of GP Connect API interaction IDs
+* Definitions
+> * [Register a patient](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_register_a_patient.html) - Use case for registering a patient with an organisation
+> * [Find a patient](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_find_a_patient.html) - Use case for finding a patient resource by business identity
+> * [Read a patient](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_read_a_patient.html) - Use case for reading a patient resource
+> * [Find a practitioner](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_find_a_practitioner.html) - Use case for finding a practitioner resource by business identity
+> * [Read a practitioner](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_read_a_practitioner.html) - Use case for reading a practitioner resource
+> * [Find an organisation](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_find_an_organisation.html) - Use case for finding an organisation resource by business identity
+> * [Read an organisation](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_read_an_organisation.html) - Use case for reading an organisation resource
+> * [Read a location](https://developer.nhs.uk/apis/gpconnect-1-2-7/foundations_use_case_read_a_location.html) - Use case for reading a location resource
 
 
 <br/>
@@ -38,6 +48,8 @@
 > FHIR is a standard describing data resources and an application programming interface (API) for exchanging electronic health records 
 * [Overview](http://www.hl7.org/implement/standards/fhir/STU3/overview-dev.html) - A developer-friendly introduction to the FHIR specification.
 * [FHIR STU3](https://www.hl7.org/fhir/stu3/) - An introduction to the version of Fhir being used in GP Connect
+* [OpenMRS FHIR (STU3)](https://github.com/openmrs/openmrs-module-fhir) - Github repo for module implementing a FHIR interface for OpenMRS
+* [OpenMRS FHIR (FHIR R4)](https://github.com/openmrs/openmrs-module-fhir2) -  Currently under development and implements the latest version - FHIR R4 
 
 ## Spine
  > Spine supports the IT infrastructure for health and social care in England.
