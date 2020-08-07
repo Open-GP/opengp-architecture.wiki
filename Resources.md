@@ -1,10 +1,6 @@
 
 <br/>
 
-# Resources
-
-<br/>
-
 ## GP Connect API
 * [GP Connect Repository](https://github.com/nhsconnect/gpconnect) - The source repository for the GP Connect specification. 
 > * [Pages](https://github.com/nhsconnect/gpconnect/tree/develop/pages) - Contains numerous markdowns outlining specifications that need to be met to comply with the GP Connect standard. 
