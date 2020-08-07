@@ -33,7 +33,7 @@
 
 ## General
 
-* [A Glossary of terms](https://github.com/Open-GP/openmrs-module-gpconnect/wiki/Glossary-of-Terms) 
+* [Glossary](https://github.com/Open-GP/openmrs-module-gpconnect/wiki/Glossary-of-Terms) 
 
 
 
